@@ -1,0 +1,5 @@
+mkdir ccor-lakehouse-risk-validation
+cd ccor-lakehouse-risk-validation
+mkdir contracts, sql, src, tests
+git init
+git branch -M main
