@@ -1,0 +1,25 @@
+{
+  "contract_id": "cde-ccor-risk-exposure-v1",
+  "dataset_name": "ccor_risk_exposures",
+  "cde_owner": "CCOR Risk Data Strategy Lead",
+  "technical_steward": "Data Engineering & Governance",
+  "sla_freshness_hours": 24,
+  "primary_keys": ["exposure_id", "as_of_date"],
+  "required_columns": {
+    "exposure_id": "STRING",
+    "as_of_date": "DATE",
+    "business_line": "STRING",
+    "counterparty_tier": "STRING",
+    "exposure_amount": "FLOAT",
+    "pd_score": "FLOAT",
+    "lgd_rate": "FLOAT",
+    "is_pii": "BOOLEAN"
+  },
+  "max_null_rates": {
+    "exposure_id": 0.0,
+    "as_of_date": 0.0,
+    "exposure_amount": 0.0,
+    "pd_score": 0.01
+  },
+  "min_row_count": 1
+}
