@@ -1,5 +1,4 @@
 -- Governed BI/Semantic View: Single source of truth for Tableau / Power BI reporting
--- Governed BI/Semantic View: Single source of truth for Tableau / Power BI reporting
 CREATE OR REPLACE VIEW vw_bi_ccor_risk_dashboard AS
 SELECT
     as_of_date,
